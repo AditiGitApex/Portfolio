@@ -34,11 +34,8 @@ export const profile = {
   },
   linkedin: {
     label: 'LinkedIn',
-    // TODO: Confirm which LinkedIn URL is correct and remove the unused one:
-    // Option A: https://www.linkedin.com/in/aditi-maurya
-    // Option B: https://www.linkedin.com/in/aditi-maurya-084724340
-    url: '',
-    todo: 'TODO: Confirm LinkedIn URL (aditi-maurya vs aditi-maurya-084724340)',
+    url: 'https://www.linkedin.com/in/aditi-maurya-084724340/',
+    todo: null,
   },
 };
 
@@ -409,7 +406,6 @@ export const featuredProjects = [
     ],
     githubUrl: 'https://github.com/AditiGitApex/MentorMesh',
     liveUrl: 'https://mentormesh-sigma.vercel.app',
-    liveVerifyTodo: 'TODO: Verify mentormesh-sigma.vercel.app opens cleanly.',
     gradient: 'from-neutral-800 via-orange-950/60 to-stone-950',
     cover: '/images/projects/mentormesh/cover.webp',
     coverAlt: 'MentorMesh Campus Q&A Platform home feed interface',
@@ -570,7 +566,6 @@ export const featuredProjects = [
     tech: ['HTML', 'Tailwind CSS', 'JavaScript'],
     githubUrl: 'https://github.com/AditiGitApex/Neko_Nation',
     liveUrl: 'https://neko-nation.vercel.app',
-    liveVerifyTodo: 'TODO: Verify neko-nation.vercel.app opens cleanly.',
     gradient: 'from-rose-950/80 via-stone-900 to-neutral-950',
     cover: '/images/projects/neko-nation/cover.webp',
     coverAlt: 'Neko Nation anime discovery site home page',
@@ -650,13 +645,12 @@ export const moreProjects = [
 ];
 
 export const remainingTodos = [
-  'Confirm LinkedIn URL (linkedin.com/in/aditi-maurya vs linkedin.com/in/aditi-maurya-084724340).',
   'Add Live Demo URLs for Customer Retention & Risk Analyzer, Loan Approval Expert System, and Slot Optimizer.',
   'Add GitHub repository links for Fake News Detection System and National Power Mix Dashboard (or keep hidden / on request).',
   'Confirm whether the MentorMesh "35% engagement increase" claim is real (kept removed until confirmed).',
   'Confirm whether to keep "Response within 24h" on the availability card (currently omitted).',
   'Confirm one-line descriptions (and tech stack for AI Prompt Library) for AI Prompt Library, IP Route Manager, and Currency Convertor.',
-  'Verify the three Vercel URLs open properly: mentormesh-sigma.vercel.app, neko-nation.vercel.app, ai-prompt-library-teal.vercel.app.',
+  'Verify ai-prompt-library-teal.vercel.app opens properly (mentormesh-sigma and neko-nation verified).',
   'Confirm Calenne template license / credit requirement before publishing.',
-  'Save project screenshots as cover.webp, 1.webp, and 2.webp inside public/images/projects/<slug>/.',
+  'Optional: replace any generated UI/result previews with live local screenshots or ESP32 hardware photo if desired.',
 ];
