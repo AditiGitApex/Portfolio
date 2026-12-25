@@ -19,15 +19,6 @@ export function CtaSection() {
               </span>
             </h2>
 
-            <p className="mt-6">
-              <a
-                href={`mailto:${profile.email}`}
-                className="text-sm font-medium text-muted-light transition-colors hover:text-ink-light sm:text-base dark:text-muted-dark dark:hover:text-ink-dark"
-              >
-                {profile.email}
-              </a>
-            </p>
-
             <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
               <a
                 href={`mailto:${profile.email}`}

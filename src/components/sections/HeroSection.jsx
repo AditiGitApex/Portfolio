@@ -59,7 +59,7 @@ export function HeroSection() {
                   className="inline-flex items-center gap-2 text-sm font-medium text-ink-light transition-colors hover:text-accent dark:text-ink-dark dark:hover:text-accent-soft"
                 >
                   <Mail className="h-4 w-4" />
-                  {profile.email}
+                  Email
                 </a>
               </div>
             </div>

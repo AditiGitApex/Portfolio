@@ -79,7 +79,7 @@ export function ResumePage() {
                   className="inline-flex items-center gap-1.5 hover:text-accent dark:hover:text-accent-soft"
                 >
                   <Mail className="h-3.5 w-3.5" />
-                  {profile.email}
+                  Email
                 </a>
                 <a
                   href={profile.github.url}

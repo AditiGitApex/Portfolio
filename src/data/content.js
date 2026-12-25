@@ -383,14 +383,14 @@ export const faqs = [
   {
     question: 'How do I contact you?',
     answer:
-      'Email me at aditim2k23@gmail.com or message me on LinkedIn.',
+      'Use the Email button to open your mail app directly, or message me on LinkedIn.',
   },
 ];
 
 export const ctaContent = {
   eyebrow: 'GET IN TOUCH',
-  headingTop: 'Have a project or role in mind?',
-  headingAccent: "Let's chat.",
+  headingTop: 'Have a project in mind?',
+  headingAccent: 'Get in touch.',
   emailLabel: 'Send an email',
 };
 

@@ -24,7 +24,7 @@ export function ContactPage() {
                 className="pill-primary"
               >
                 <Mail className="h-4 w-4" />
-                Email {profile.email}
+                Send an email
                 <ArrowUpRight className="h-4 w-4" />
               </a>
             </div>
@@ -44,7 +44,8 @@ export function ContactPage() {
                     className="mt-1 inline-flex items-center gap-2 font-serif text-2xl text-ink-light hover:text-accent dark:text-ink-dark dark:hover:text-accent-soft"
                   >
                     <Mail className="h-4 w-4" />
-                    {profile.email}
+                    Send an email
+                    <ArrowUpRight className="h-4 w-4" />
                   </a>
                 </div>
 
