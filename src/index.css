@@ -12,7 +12,7 @@
   }
 
   *:focus-visible {
-    outline: 2px solid #c4623f;
+    outline: 2px solid #f97316;
     outline-offset: 3px;
   }
 }
@@ -35,7 +35,7 @@
   }
 
   .pill-primary {
-    @apply pill-btn bg-ink-light text-canvas-light hover:bg-accent dark:bg-ink-dark dark:text-canvas-dark dark:hover:bg-accent-soft;
+    @apply pill-btn bg-accent text-white hover:bg-accent-soft dark:bg-accent-soft dark:text-canvas-dark dark:hover:bg-accent;
   }
 
   .pill-secondary {

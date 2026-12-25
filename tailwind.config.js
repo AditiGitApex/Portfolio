@@ -10,28 +10,28 @@ export default {
       },
       colors: {
         canvas: {
-          light: '#FAF8F5',
-          dark: '#111110',
+          light: '#FFFFFF',
+          dark: '#050505',
         },
         surface: {
-          light: '#F2EFEA',
-          dark: '#1A1917',
+          light: '#F7F7F7',
+          dark: '#111111',
         },
         ink: {
-          light: '#161513',
-          dark: '#F3F1EC',
+          light: '#0A0A0A',
+          dark: '#FAFAFA',
         },
         muted: {
-          light: '#64605A',
-          dark: '#A39E94',
+          light: '#525252',
+          dark: '#A3A3A3',
         },
         accent: {
-          DEFAULT: '#C4623F',
-          soft: '#D97B59',
+          DEFAULT: '#EA580C',
+          soft: '#F97316',
         },
         line: {
-          light: '#E6E1D8',
-          dark: '#2A2824',
+          light: '#E5E5E5',
+          dark: '#242424',
         },
       },
       letterSpacing: {
