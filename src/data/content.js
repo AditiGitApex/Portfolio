@@ -41,14 +41,14 @@ export const profile = {
 };
 
 export const heroContent = {
-  eyebrow: 'FINAL-YEAR COMPUTER ENGINEERING · OPEN TO ROLES',
+  eyebrow: 'OPEN TO AI, DATA & BACKEND ROLES',
   headlineLines: [
     "Hi, I'm Aditi —",
-    'I build AI, data &',
-    'full-stack products.',
+    'I turn data & AI models',
+    'into shipped products.',
   ],
   subtext:
-    'Final-year Computer Engineering student building machine learning models, computer vision pipelines, analytics dashboards, and full-stack web apps.',
+    'Building machine learning pipelines, real-time computer vision systems, analytics dashboards, and full-stack web apps — backed by ML internship experience and three hackathon finals.',
   primaryCta: { label: 'View my work', to: '/projects' },
   secondaryCta: { label: 'About me', to: '/about' },
   availabilityCard: {
@@ -93,7 +93,7 @@ export const aboutContent = {
   eyebrow: 'ABOUT',
   heading: 'Turning messy data and ambitious ideas into working products.',
   paragraph:
-    "I'm a final-year Computer Engineering student who enjoys turning messy data and ambitious ideas into working products. My work spans machine learning, computer vision, and full-stack web apps, including projects that connect AI models to real hardware. I care about clean code, explainable results, and shipping things people can actually use.",
+    'I specialize in turning raw datasets and ambitious ideas into reliable software. My work spans machine learning, computer vision connected to real hardware, data analytics in Python and Power BI, and full-stack web applications — with a focus on clean code, explainable results, and real-world usability.',
 };
 
 export const whatIDo = [
