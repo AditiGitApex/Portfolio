@@ -19,6 +19,7 @@ export const navigation = [
   { label: 'Home', to: '/' },
   { label: 'About', to: '/about' },
   { label: 'Projects', to: '/projects' },
+  { label: 'Resume', to: '/resume' },
   { label: 'Contact', to: '/contact' },
 ];
 
@@ -155,11 +156,59 @@ export const howIBuild = [
   },
 ];
 
+export const experienceSummary = '1 role · 3 mos';
+
 export const experience = [
   {
     role: 'Data Analysis & Python Intern (Machine Learning)',
     organization: 'Exceleur Services Pvt. Ltd.',
+    orgBadge: 'EXCELEUR',
+    orgSub: 'Services Pvt. Ltd.',
     period: 'Jan 2026 – Mar 2026',
+    durationBadge: '3 mos',
+    focus: 'Machine Learning & Data Analytics',
+    tech: [
+      'Python',
+      'Pandas',
+      'Scikit-learn',
+      'Streamlit',
+      'EDA',
+      'Classification',
+    ],
+    numberedHighlights: [
+      {
+        num: '01',
+        title: 'Python data pipelines & EDA',
+        detail:
+          'Built Python data pipelines (Pandas, Scikit-learn) to clean and process 5,000+ customer records for the Customer Retention & Risk Analyzer project, automating EDA and feature engineering on tenure, billing and usage data to uncover churn drivers.',
+      },
+      {
+        num: '02',
+        title: 'Churn classification models',
+        detail:
+          'Developed and evaluated classification models to predict customer churn risk and probability scores.',
+      },
+      {
+        num: '03',
+        title: 'Interactive Streamlit dashboard',
+        detail:
+          'Deployed and iterated on an interactive Streamlit dashboard for churn-risk visualisation, cutting manual reporting time by 70% through continuous debugging and testing.',
+      },
+      {
+        num: '04',
+        title: 'Pipeline reliability & teamwork',
+        detail:
+          'Debugged data and model pipeline issues with the team to keep outputs reliable and explainable, writing clean, well-documented code.',
+      },
+    ],
+    impact: {
+      value: 70,
+      suffix: '%',
+      caption: 'less manual reporting time',
+      beforeLabel: 'Manual reporting',
+      afterLabel: 'Streamlit dashboard',
+      afterWidthPercent: 30,
+    },
     highlights: [
       'Built Python data pipelines (Pandas, Scikit-learn) to clean and process 5,000+ customer records, automating EDA and feature engineering on tenure, billing and usage data to find key churn drivers.',
       'Developed and evaluated classification models to predict customer churn risk and probability scores.',
@@ -171,11 +220,31 @@ export const experience = [
 
 export const education = [
   {
-    degree: 'B.Tech in Computer Engineering',
+    degree: 'B.Tech in Computer Engineering (Final Year)',
     institution: 'L.J. Institute of Engineering and Technology',
     period: '2023 – 2027',
   },
 ];
+
+export const resumeContent = {
+  eyebrow: 'RESUME',
+  heading: 'Experience, education & skills at a glance',
+  description:
+    'Structured, print-ready CV covering my ML & data analytics internship, B.Tech coursework, technical stack, key projects, certifications, and hackathon finals.',
+  profileSummary:
+    'Final-year Computer Engineering student with hands-on experience across data analysis, AI/ML, and full-stack development — SQL, Python, Power BI data modelling, React.js, Node.js, Express.js, and MongoDB. Skilled in cleaning and validating large datasets, building star-schema models, and turning raw data into insights through dashboards, plus computer-vision pipelines, LLM-integrated web apps, and REST APIs. Three-time hackathon finalist.',
+  pdfUrl: '/Aditi_Maurya_Resume.pdf',
+  pdfAvailable: false,
+  pdfTodo:
+    'TODO: Export a redacted PDF (without phone/location/CGPA) to public/Aditi_Maurya_Resume.pdf if desired, or use Print / Save as PDF on /resume.',
+  highlightedSlugs: [
+    'ambulance-detection',
+    'customer-retention-risk-analyzer',
+    'mentormesh',
+    'loan-approval-expert-system',
+    'fake-news-detection',
+  ],
+};
 
 export const achievements = [
   {
@@ -217,58 +286,77 @@ export const certifications = [
 
 export const skillsGrouped = [
   {
-    group: 'Languages',
-    items: ['Python', 'SQL', 'Java', 'JavaScript', 'TypeScript', 'HTML', 'CSS'],
+    group: 'Languages & Databases',
+    items: [
+      'Python',
+      'SQL',
+      'Java',
+      'JavaScript',
+      'TypeScript',
+      'PostgreSQL',
+      'MySQL',
+      'MongoDB',
+    ],
   },
   {
-    group: 'AI / ML',
+    group: 'AI / Machine Learning',
     items: [
       'Scikit-learn',
       'TensorFlow',
       'OpenCV',
       'YOLOv8n',
-      'Pandas',
-      'NumPy',
+      'Model Development',
     ],
   },
   {
     group: 'Generative AI',
     items: [
-      'LLM API Integration',
+      'LLM API Integration (OpenAI, Anthropic Claude, Google Gemini)',
       'Prompt Engineering',
       'Vertex AI',
       'ChatGPT',
       'Gemini',
+      'Grok',
     ],
   },
   {
     group: 'Data & Visualisation',
     items: [
-      'Power BI (data modelling, DAX)',
+      'Pandas',
+      'NumPy',
+      'Power BI (Data Modelling, DAX)',
       'Streamlit',
       'Matplotlib',
-      'Jupyter',
       'EDA',
-      'Data cleaning and validation',
+      'Data Cleaning & Validation',
     ],
   },
   {
-    group: 'Web & Databases',
+    group: 'Web, Backend & APIs',
     items: [
-      'Next.js',
+      'HTML5',
+      'CSS3',
       'React.js',
+      'Next.js',
       'Node.js',
       'Express.js',
       'REST APIs',
       'Prisma',
-      'PostgreSQL',
-      'MongoDB',
-      'MySQL',
+      'Basic Authentication & Web Security',
     ],
   },
   {
-    group: 'Tools',
-    items: ['Git/GitHub', 'Google Colab', 'Roboflow', 'Kaggle'],
+    group: 'Tools & Soft Skills',
+    items: [
+      'Git / GitHub',
+      'Jupyter Notebook',
+      'Google Colab',
+      'Roboflow',
+      'Kaggle',
+      'Debugging & Testing',
+      'Problem-Solving',
+      'Communication & Collaboration',
+    ],
   },
 ];
 
@@ -301,11 +389,9 @@ export const faqs = [
 
 export const ctaContent = {
   eyebrow: 'GET IN TOUCH',
-  heading: "Let's build something together",
-  description:
-    'Looking for an AI, data analytics, or backend intern who ships clean, explainable work? Reach out by email or explore the code on GitHub.',
-  primaryLabel: "Let's talk",
-  secondaryLabel: 'Contact page',
+  headingTop: 'Have a project or role in mind?',
+  headingAccent: "Let's chat.",
+  emailLabel: 'Send an email',
 };
 
 export const featuredProjects = [
@@ -652,5 +738,6 @@ export const remainingTodos = [
   'Confirm one-line descriptions (and tech stack for AI Prompt Library) for AI Prompt Library, IP Route Manager, and Currency Convertor.',
   'Verify ai-prompt-library-teal.vercel.app opens properly (mentormesh-sigma and neko-nation verified).',
   'Confirm Calenne template license / credit requirement before publishing.',
+  'Optional: Export a redacted PDF (without phone, location, CGPA, or 35% claim) to public/Aditi_Maurya_Resume.pdf if you want a static file download (Save as PDF via Print already works on /resume).',
   'Optional: replace any generated UI/result previews with live local screenshots or ESP32 hardware photo if desired.',
 ];

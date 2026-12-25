@@ -4,7 +4,7 @@ import { navigation, profile, siteMeta } from '../../data/content';
 
 export function Footer() {
   return (
-    <footer className="section-border bg-canvas-light dark:bg-canvas-dark">
+    <footer className="no-print section-border bg-canvas-light dark:bg-canvas-dark">
       <div className="container-editorial py-14">
         <div className="grid gap-10 md:grid-cols-12">
           <div className="md:col-span-5">
